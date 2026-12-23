@@ -50,4 +50,17 @@ Thumbs.db
 	- Log in to github
 	- Create new repository
 	- Repository name: LeviJKuhn.github.io
-	
+	- Rename: main-->master 
+Adding it under GIT source control (continued)
+	- git config --global core.longpaths true
+	- git add .
+	- git commit -m "Initialize Obsidian vault"
+	- git remote add origin https://github.com/LeviJKuhn/LeviJKuhn.github.io 
+	- git push -u origin master
+GIT Obsidian Plug In
+    - Settings → Community plugins → install Git.
+    - Configure:
+        - Auto commit-and-sync interval (minutes): 5
+        - Auto commit-and-sync after stopping file edits: Enable
+            - Commit message on auto commit-and-sync: `vault: {{date}}`.
+            - Pull on startup: Enabled
