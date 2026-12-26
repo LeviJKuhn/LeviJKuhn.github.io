@@ -2,7 +2,7 @@
 .DS_Store
 Thumbs.db
 
-# Obsidian files belong in the private vault repo
+# Obsidian files belong in the public vault repo
 .obsidian/
 .trash/
 
@@ -14,3 +14,8 @@ dist/
 # Local secrets
 .env
 .env.*
+
+# Test and demo output
+test-results/
+playwright-report/
+demo-results/
