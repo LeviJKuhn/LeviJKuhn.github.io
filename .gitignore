@@ -5,3 +5,12 @@ Thumbs.db
 # Obsidian files belong in the private vault repo
 .obsidian/
 .trash/
+
+# Build output and dependencies
+node_modules/
+dist/
+.astro/
+
+# Local secrets
+.env
+.env.*

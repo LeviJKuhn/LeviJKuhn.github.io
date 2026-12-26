@@ -1,0 +1,52 @@
+---
+import Base from '../layouts/Base.astro';
+
+const intro =
+  "I'm a Machine Learning Engineer specializing in Agentic Workflows and Computer Vision.";
+---
+
+<Base title="Levi Kuhn | Machine Learning Engineer" description={intro}>
+  <main>
+    <h1>Levi Kuhn</h1>
+    <p>{intro}</p>
+    <p class="note">Full site coming soon.</p>
+    <nav aria-label="Social links">
+      <a href="https://github.com/LeviJKuhn">GitHub</a>
+      <a href="https://www.linkedin.com/in/levijkuhn">LinkedIn</a>
+    </nav>
+  </main>
+</Base>
+
+<style>
+  main {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    min-height: 100svh;
+    max-width: 40rem;
+    margin: 0 auto;
+    padding: 2rem 1.5rem;
+  }
+
+  h1 {
+    margin: 0;
+    font-size: clamp(2.5rem, 10vw, 4.5rem);
+    line-height: 1.1;
+    letter-spacing: -0.03em;
+  }
+
+  p {
+    margin: 1rem 0 0;
+    font-size: 1.125rem;
+  }
+
+  .note {
+    color: var(--muted);
+  }
+
+  nav {
+    display: flex;
+    gap: 1.5rem;
+    margin-top: 2rem;
+  }
+</style>
