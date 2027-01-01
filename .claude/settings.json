@@ -4,6 +4,7 @@
     "allow": [
       "Edit(./**)",
       "Bash(queue gate)",
+      "Bash(queue add *)",
       "Bash(git status *)",
       "Bash(git diff *)",
       "Bash(git log *)",
@@ -14,6 +15,7 @@
       "Bash(git mv *)",
       "Bash(git rm *)",
       "PowerShell(queue gate)",
+      "PowerShell(queue add *)",
       "PowerShell(git status *)",
       "PowerShell(git diff *)",
       "PowerShell(git log *)",
